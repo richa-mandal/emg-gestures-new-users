@@ -1,0 +1,4 @@
+setup,accuracy
+random split of windows,0.9026
+"person 19, copy kept",0.9384
+"person 19, copy removed",0.354

@@ -1,0 +1,190 @@
+person,method,calibration_cycles,accuracy,accuracy_1s_vote
+1,"LDA, other people",0,0.4197,0.4624
+1,"Boosting, other people",0,0.5935,0.711
+1,"Neural network, other people",0,0.5601,0.7052
+1,"LDA, own data only",1,0.8149,0.9017
+1,"Boosting, other people + own data",1,0.7668,0.9075
+1,"LDA, own data only",2,0.8974,0.948
+1,"Boosting, other people + own data",2,0.809,0.9191
+1,"LDA, own data only",4,0.9195,0.9653
+1,"Boosting, other people + own data",4,0.8733,0.948
+2,"LDA, other people",0,0.6575,0.7182
+2,"Boosting, other people",0,0.677,0.7545
+2,"Neural network, other people",0,0.547,0.6091
+2,"LDA, own data only",1,0.8122,0.8591
+2,"Boosting, other people + own data",1,0.7839,0.85
+2,"LDA, own data only",2,0.8166,0.85
+2,"Boosting, other people + own data",2,0.8178,0.8727
+2,"LDA, own data only",4,0.8505,0.8864
+2,"Boosting, other people + own data",4,0.864,0.9091
+3,"LDA, other people",0,0.2566,0.2542
+3,"Boosting, other people",0,0.2959,0.2768
+3,"Neural network, other people",0,0.3487,0.3616
+3,"LDA, own data only",1,0.6667,0.7062
+3,"Boosting, other people + own data",1,0.4034,0.3898
+3,"LDA, own data only",2,0.7453,0.7797
+3,"Boosting, other people + own data",2,0.5319,0.548
+3,"LDA, own data only",4,0.8264,0.8927
+3,"Boosting, other people + own data",4,0.7434,0.8362
+4,"LDA, other people",0,0.4922,0.5455
+4,"Boosting, other people",0,0.5525,0.608
+4,"Neural network, other people",0,0.5452,0.608
+4,"LDA, own data only",1,0.8132,0.8864
+4,"Boosting, other people + own data",1,0.6814,0.7784
+4,"LDA, own data only",2,0.8604,0.9148
+4,"Boosting, other people + own data",2,0.7398,0.8466
+4,"LDA, own data only",4,0.9285,0.9773
+4,"Boosting, other people + own data",4,0.8259,0.8977
+5,"LDA, other people",0,0.2057,0.2011
+5,"Boosting, other people",0,0.2658,0.2529
+5,"Neural network, other people",0,0.3222,0.3333
+5,"LDA, own data only",1,0.7969,0.8563
+5,"Boosting, other people + own data",1,0.5405,0.6034
+5,"LDA, own data only",2,0.8454,0.9138
+5,"Boosting, other people + own data",2,0.648,0.7414
+5,"LDA, own data only",4,0.8621,0.9138
+5,"Boosting, other people + own data",4,0.7394,0.8448
+6,"LDA, other people",0,0.5116,0.4909
+6,"Boosting, other people",0,0.5211,0.5409
+6,"Neural network, other people",0,0.4275,0.4409
+6,"LDA, own data only",1,0.6912,0.7727
+6,"Boosting, other people + own data",1,0.7283,0.7864
+6,"LDA, own data only",2,0.8394,0.9045
+6,"Boosting, other people + own data",2,0.8151,0.8864
+6,"LDA, own data only",4,0.8637,0.9182
+6,"Boosting, other people + own data",4,0.8602,0.95
+7,"LDA, other people",0,0.2389,0.2589
+7,"Boosting, other people",0,0.3211,0.3304
+7,"Neural network, other people",0,0.3402,0.3571
+7,"LDA, own data only",1,0.657,0.6964
+7,"Boosting, other people + own data",1,0.6247,0.7277
+7,"LDA, own data only",2,0.8313,0.8661
+7,"Boosting, other people + own data",2,0.7116,0.7946
+7,"LDA, own data only",4,0.9047,0.942
+7,"Boosting, other people + own data",4,0.8081,0.875
+8,"LDA, other people",0,0.4405,0.5022
+8,"Boosting, other people",0,0.4498,0.5112
+8,"Neural network, other people",0,0.4168,0.4395
+8,"LDA, own data only",1,0.7814,0.843
+8,"Boosting, other people + own data",1,0.5711,0.6951
+8,"LDA, own data only",2,0.8404,0.9103
+8,"Boosting, other people + own data",2,0.7018,0.8072
+8,"LDA, own data only",4,0.8565,0.9193
+8,"Boosting, other people + own data",4,0.7641,0.843
+9,"LDA, other people",0,0.5249,0.5799
+9,"Boosting, other people",0,0.5446,0.6119
+9,"Neural network, other people",0,0.4626,0.4886
+9,"LDA, own data only",1,0.7649,0.79
+9,"Boosting, other people + own data",1,0.7367,0.8447
+9,"LDA, own data only",2,0.8999,0.9361
+9,"Boosting, other people + own data",2,0.7898,0.863
+9,"LDA, own data only",4,0.9011,0.9452
+9,"Boosting, other people + own data",4,0.8617,0.9224
+10,"LDA, other people",0,0.3674,0.4022
+10,"Boosting, other people",0,0.279,0.3184
+10,"Neural network, other people",0,0.2757,0.3352
+10,"LDA, own data only",1,0.6128,0.6425
+10,"Boosting, other people + own data",1,0.4965,0.581
+10,"LDA, own data only",2,0.6265,0.6592
+10,"Boosting, other people + own data",2,0.5191,0.5642
+10,"LDA, own data only",4,0.8326,0.8994
+10,"Boosting, other people + own data",4,0.6728,0.7318
+11,"LDA, other people",0,0.5147,0.5683
+11,"Boosting, other people",0,0.5789,0.6667
+11,"Neural network, other people",0,0.5543,0.6066
+11,"LDA, own data only",1,0.8742,0.9454
+11,"Boosting, other people + own data",1,0.8184,0.9344
+11,"LDA, own data only",2,0.9096,0.9672
+11,"Boosting, other people + own data",2,0.8337,0.9454
+11,"LDA, own data only",4,0.9627,1.0
+11,"Boosting, other people + own data",4,0.918,0.9781
+12,"LDA, other people",0,0.5585,0.6089
+12,"Boosting, other people",0,0.5708,0.6089
+12,"Neural network, other people",0,0.5779,0.6425
+12,"LDA, own data only",1,0.8527,0.8883
+12,"Boosting, other people + own data",1,0.6896,0.7263
+12,"LDA, own data only",2,0.8874,0.9162
+12,"Boosting, other people + own data",2,0.7139,0.7654
+12,"LDA, own data only",4,0.9254,0.9385
+12,"Boosting, other people + own data",4,0.8175,0.8492
+13,"LDA, other people",0,0.2142,0.2143
+13,"Boosting, other people",0,0.2814,0.3095
+13,"Neural network, other people",0,0.276,0.2778
+13,"LDA, own data only",1,0.8939,0.9206
+13,"Boosting, other people + own data",1,0.6031,0.7063
+13,"LDA, own data only",2,0.953,0.9762
+13,"Boosting, other people + own data",2,0.7602,0.8492
+13,"LDA, own data only",4,0.9778,0.9921
+13,"Boosting, other people + own data",4,0.8643,0.9365
+14,"LDA, other people",0,0.4993,0.4923
+14,"Boosting, other people",0,0.5487,0.5692
+14,"Neural network, other people",0,0.6656,0.6769
+14,"LDA, own data only",1,0.8198,0.8385
+14,"Boosting, other people + own data",1,0.6929,0.7769
+14,"LDA, own data only",2,0.9146,0.9462
+14,"Boosting, other people + own data",2,0.7884,0.8308
+14,"LDA, own data only",4,0.9486,0.9769
+14,"Boosting, other people + own data",4,0.9032,0.9615
+15,"LDA, other people",0,0.2725,0.2762
+15,"Boosting, other people",0,0.3015,0.3425
+15,"Neural network, other people",0,0.206,0.1934
+15,"LDA, own data only",1,0.6166,0.6464
+15,"Boosting, other people + own data",1,0.4958,0.5635
+15,"LDA, own data only",2,0.8516,0.8895
+15,"Boosting, other people + own data",2,0.6793,0.7293
+15,"LDA, own data only",4,0.9274,0.9779
+15,"Boosting, other people + own data",4,0.8015,0.8785
+16,"LDA, other people",0,0.3594,0.3812
+16,"Boosting, other people",0,0.4458,0.5083
+16,"Neural network, other people",0,0.2687,0.2928
+16,"LDA, own data only",1,0.675,0.7348
+16,"Boosting, other people + own data",1,0.6225,0.7293
+16,"LDA, own data only",2,0.7922,0.8232
+16,"Boosting, other people + own data",2,0.6676,0.7514
+16,"LDA, own data only",4,0.8461,0.8895
+16,"Boosting, other people + own data",4,0.7954,0.8785
+17,"LDA, other people",0,0.3325,0.3757
+17,"Boosting, other people",0,0.3037,0.3481
+17,"Neural network, other people",0,0.3207,0.3923
+17,"LDA, own data only",1,0.6514,0.6961
+17,"Boosting, other people + own data",1,0.378,0.4144
+17,"LDA, own data only",2,0.8009,0.8674
+17,"Boosting, other people + own data",2,0.5563,0.6133
+17,"LDA, own data only",4,0.8259,0.8785
+17,"Boosting, other people + own data",4,0.6433,0.7127
+18,"LDA, other people",0,0.5218,0.5519
+18,"Boosting, other people",0,0.5307,0.5574
+18,"Neural network, other people",0,0.4998,0.5137
+18,"LDA, own data only",1,0.7527,0.8087
+18,"Boosting, other people + own data",1,0.6304,0.6831
+18,"LDA, own data only",2,0.8731,0.9071
+18,"Boosting, other people + own data",2,0.682,0.765
+18,"LDA, own data only",4,0.9021,0.9344
+18,"Boosting, other people + own data",4,0.7958,0.8361
+19,"LDA, other people",0,0.2492,0.2611
+19,"Boosting, other people",0,0.2774,0.3111
+19,"Neural network, other people",0,0.2445,0.25
+19,"LDA, own data only",1,0.8354,0.9222
+19,"Boosting, other people + own data",1,0.5002,0.5889
+19,"LDA, own data only",2,0.8632,0.9278
+19,"Boosting, other people + own data",2,0.7447,0.9111
+19,"LDA, own data only",4,0.9107,0.9722
+19,"Boosting, other people + own data",4,0.7978,0.9222
+20,"LDA, other people",0,0.4071,0.4432
+20,"Boosting, other people",0,0.447,0.4886
+20,"Neural network, other people",0,0.4128,0.4432
+20,"LDA, own data only",1,0.8119,0.875
+20,"Boosting, other people + own data",1,0.7088,0.8352
+20,"LDA, own data only",2,0.8979,0.9545
+20,"Boosting, other people + own data",2,0.8209,0.9318
+20,"LDA, own data only",4,0.9116,0.9886
+20,"Boosting, other people + own data",4,0.8684,0.9432
+22,"LDA, other people",0,0.4799,0.5028
+22,"Boosting, other people",0,0.5767,0.648
+22,"Neural network, other people",0,0.5908,0.6648
+22,"LDA, own data only",1,0.8872,0.8994
+22,"Boosting, other people + own data",1,0.7938,0.8547
+22,"LDA, own data only",2,0.9042,0.9162
+22,"Boosting, other people + own data",2,0.8528,0.8939
+22,"LDA, own data only",4,0.9269,0.9441
+22,"Boosting, other people + own data",4,0.8702,0.9106
